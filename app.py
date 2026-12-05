@@ -1,7 +1,7 @@
 
 import streamlit as st
 import pandas as pd
-import pickle
+import joblib
 from pathlib import Path
 
 # Page configuration
@@ -16,8 +16,7 @@ MODEL_PATH = Path(__file__).parent / "models" / "loan_eligibility_model.pkl"
 
 @st.cache_resource
 def load_model():
-    with open(MODEL_PATH, "rb") as file:
-        return pickle.load(file)
+    return joblib.load(MODEL_PATH)
     
 
 try:
