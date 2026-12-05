@@ -7,7 +7,7 @@ from pathlib import Path
 # Page configuration
 st.set_page_config(
     page_title="Loan Eligibility Predictor",
-    page_icon="🏦",
+    page_icon="🪙",
     layout="centered"
 )
 
@@ -27,16 +27,16 @@ except Exception as error:
     st.stop()
 
 # Application heading
-st.title("🏦 Intelligent Loan Eligibility System")
+st.title("🏦 Bank Loan Eligibility System")
 
 st.write(
     "Enter the applicant's information below to predict "
-    "the likely historical loan approval outcome."
+    "the likely loan approval outcome based on historical record."
 )
 
 st.info(
     "This system predicts historical loan approval patterns "
-    "from its training dataset. It does not establish whether "
+    "from its training dataset. Note: It does not establish whether "
     "a borrower will repay a loan or default."
 )
 
